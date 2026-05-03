@@ -20,7 +20,7 @@ To get started with Harvestify locally, follow these steps:
 
 1. **Clone the repository**:
     ```sh
-    git clone https://github.com/MGJillaniMughal/Harvestify-AI-Powered-Plant-Health-Assistant.git
+    git clone https://github.com/peak-omar/Harvestify-AI-Powered-Plant-Health-Assistant.git
     ```
 2. **Navigate to the project directory**:
     ```sh
@@ -122,9 +122,9 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 
 If you have any questions or feedback, feel free to reach out:
 
-- **Email**: [m.g.jillani123@gmail.com](mailto:m.g.jillani123@gmail.com)
-- **Phone**: +92 321 1174167
-- **Address**: Lahore, Pakistan
+- **Email**: supax82@gmail.com
+- **Phone**: +52 1 55 5404 1258
+- **Address**: Mexico city, Mexico
 
 ---
 
